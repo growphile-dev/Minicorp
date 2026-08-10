@@ -1,7 +1,9 @@
-logs/
-backups/
-*.log
 venv/
+api/venv/
 __pycache__/
 *.pyc
-.env
+.pgpass
+logs/*.log
+backups/*.sql
+.DS_Store
+.vscode/
